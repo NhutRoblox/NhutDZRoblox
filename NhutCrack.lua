@@ -1,3 +1,5 @@
+task.wait(60)
+
 local Players = game:GetService("Players")
 local Lighting = game:GetService("Lighting")
 local TweenService = game:GetService("TweenService")
@@ -104,7 +106,7 @@ local btnCorner = Instance.new("UICorner")
 btnCorner.CornerRadius = UDim.new(0, 6)
 btnCorner.Parent = leaveButton
 
--- Lưu trạng thái cũ để khôi phục khi cần
+-- Khóa di chuyển, nhảy và góc nhìn camera
 local savedWalkSpeed, savedJumpPower, savedJumpHeight, savedUseJumpPower
 local lockedCFrame = camera.CFrame
 local cameraConn: RBXScriptConnection?
@@ -168,5 +170,6 @@ leaveButton.MouseButton1Click:Connect(function()
 	isLeaving = true
 	leaveButton.Active = false
 	lockControls(false)
-	player:Kick("You have left the experience.")
+
+	game:Shutdown()
 end)
