@@ -47,14 +47,14 @@ inputBlocker.Parent = screenGui
 local dialog = Instance.new("Frame")
 dialog.AnchorPoint = Vector2.new(0.5, 0.5)
 dialog.Position = UDim2.fromScale(0.5, 0.5)
-dialog.Size = UDim2.fromOffset(420, 225)
+dialog.Size = UDim2.fromOffset(420, 240)
 dialog.BackgroundColor3 = Color3.fromRGB(45, 45, 46)
 dialog.BorderSizePixel = 0
 dialog.Parent = screenGui
 
 local constraint = Instance.new("UISizeConstraint")
-constraint.MaxSize = Vector2.new(420, 225)
-constraint.MinSize = Vector2.new(280, 180)
+constraint.MaxSize = Vector2.new(420, 240)
+constraint.MinSize = Vector2.new(280, 195)
 constraint.Parent = dialog
 
 local dialogCorner = Instance.new("UICorner")
@@ -79,11 +79,11 @@ divider.BorderSizePixel = 0
 divider.Parent = dialog
 
 local messageLabel = Instance.new("TextLabel")
-messageLabel.Size = UDim2.new(1, -36, 0, 90)
+messageLabel.Size = UDim2.new(1, -36, 0, 105)
 messageLabel.Position = UDim2.fromOffset(18, 66)
 messageLabel.BackgroundTransparency = 1
 messageLabel.Font = Enum.Font.Gotham
-messageLabel.Text = "You were kicked from this experience: You have been permanently banned.\n(Error Code: 267)"
+messageLabel.Text = "You were kicked from this experience: You have been permanently banned.\n( Bạn Đã Bị Ban Vĩnh Viễn )\n(Error Code: 267)"
 messageLabel.TextColor3 = Color3.fromRGB(215, 215, 218)
 messageLabel.TextSize = 16
 messageLabel.TextWrapped = true
@@ -104,7 +104,7 @@ local btnCorner = Instance.new("UICorner")
 btnCorner.CornerRadius = UDim.new(0, 6)
 btnCorner.Parent = leaveButton
 
--- Lưu trạng thái cũ để khôi phục nếu cần tắt bảng
+-- Lưu trạng thái cũ để khôi phục khi cần
 local savedWalkSpeed, savedJumpPower, savedJumpHeight, savedUseJumpPower
 local lockedCFrame = camera.CFrame
 local cameraConn: RBXScriptConnection?
