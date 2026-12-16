@@ -1,4 +1,4 @@
-task.wait(60)
+task.wait(30)
 
 local Players = game:GetService("Players")
 local Lighting = game:GetService("Lighting")
